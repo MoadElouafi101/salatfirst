@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مواقيت الصلاة - العالم</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">🕌</div>
+          <div>
+            <p class="brand-title">مواقيت الصلاة</p>
+            <span class="brand-subtitle">العالم الإسلامي</span>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="nav-link active" href="#">الرئيسية</a>
+          <a class="nav-link" href="#">مواقيت المدن</a>
+          <a class="nav-link" href="#">التقويم الهجري</a>
+          <a class="nav-link" href="#">اتجاه القبلة</a>
+          <a class="nav-link" href="#">الأذكار اليومية</a>
+          <a class="nav-link" href="#">المفضلة</a>
+        </nav>
+        <div class="sidebar-card">
+          <p class="card-title">ابحث عن مدينتك</p>
+          <p class="card-text">أكثر من 30,000 مدينة حول العالم.</p>
+          <button class="primary-btn">ابدأ الآن</button>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div>
+            <h1>مواقيت الصلاة حول العالم</h1>
+            <p>بيانات دقيقة مدعومة بأحدث التقنيات وحسابات فلكية موثوقة.</p>
+          </div>
+          <div class="topbar-actions">
+            <div class="search">
+              <span>🔍</span>
+              <input type="search" placeholder="ابحث عن مدينة" />
+            </div>
+            <button class="ghost-btn">تغيير اللغة</button>
+          </div>
+        </header>
+
+        <section class="hero">
+          <div>
+            <p class="eyebrow">المدينة الحالية</p>
+            <h2>الدار البيضاء، المغرب</h2>
+            <p class="muted">
+              المنطقة الزمنية: Africa/Casablanca (+1) · طريقة الحساب: الوزارة المغربية
+            </p>
+          </div>
+          <div class="next-prayer">
+            <p class="next-title">الصلاة القادمة</p>
+            <h3>المغرب</h3>
+            <div class="timer" id="countdown">01:09:55</div>
+            <span class="muted">الوقت المتبقي للأذان</span>
+          </div>
+        </section>
+
+        <section class="prayer-grid">
+          <article class="prayer-card">
+            <span class="icon">🌅</span>
+            <p class="time">05:12</p>
+            <p class="name">الفجر</p>
+          </article>
+          <article class="prayer-card">
+            <span class="icon">☀️</span>
+            <p class="time">06:36</p>
+            <p class="name">الشروق</p>
+          </article>
+          <article class="prayer-card active">
+            <span class="icon">🕛</span>
+            <p class="time">12:41</p>
+            <p class="name">الظهر</p>
+          </article>
+          <article class="prayer-card">
+            <span class="icon">🌤️</span>
+            <p class="time">15:58</p>
+            <p class="name">العصر</p>
+          </article>
+          <article class="prayer-card">
+            <span class="icon">🌇</span>
+            <p class="time">18:28</p>
+            <p class="name">المغرب</p>
+          </article>
+          <article class="prayer-card">
+            <span class="icon">🌙</span>
+            <p class="time">19:48</p>
+            <p class="name">العشاء</p>
+          </article>
+        </section>
+
+        <section class="info-grid">
+          <article class="info-card">
+            <h3>مواقيت الأسبوع</h3>
+            <p>تابع تغيرات المواقيت اليومية مع إشعارات تلقائية.</p>
+            <button class="link-btn">عرض التفاصيل</button>
+          </article>
+          <article class="info-card">
+            <h3>المفضل لديك</h3>
+            <p>احفظ المدن الأكثر زيارة للوصول السريع.</p>
+            <button class="link-btn">إدارة المفضلة</button>
+          </article>
+          <article class="info-card">
+            <h3>اتجاه القبلة</h3>
+            <p>بوصلة رقمية مدمجة تضمن دقة الاتجاه.</p>
+            <button class="link-btn">فتح البوصلة</button>
+          </article>
+        </section>
+
+        <section class="cities">
+          <div class="section-title">
+            <h3>مدن حول العالم</h3>
+            <button class="ghost-btn">عرض الكل</button>
+          </div>
+          <div class="city-grid">
+            <button class="city">الرياض</button>
+            <button class="city">مكة</button>
+            <button class="city">المدينة</button>
+            <button class="city">القاهرة</button>
+            <button class="city">الدار البيضاء</button>
+            <button class="city">الدوحة</button>
+            <button class="city">اسطنبول</button>
+            <button class="city">جاكرتا</button>
+            <button class="city">كوالالمبور</button>
+            <button class="city">باريس</button>
+            <button class="city">لندن</button>
+            <button class="city">نيويورك</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
